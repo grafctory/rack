@@ -8,7 +8,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 > [!NOTE]
 > Published as `@grafctory/rack` from version 0.8.2; earlier versions were published as `@metreeca/rack`.
 
-## [Unreleased](https://github.com/grafctory/rack/compare/v0.8.3...HEAD)
+## [Unreleased](https://github.com/grafctory/rack/compare/v0.8.4...HEAD)
+
+## [0.8.4](https://github.com/grafctory/rack/compare/v0.8.3...v0.8.4) - 2026-12-17
 
 ### Security
 
