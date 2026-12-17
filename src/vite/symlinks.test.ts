@@ -217,8 +217,8 @@ describe("symlinks()", () => {
 
 	describe("file serving", () => {
 
-		function allowed(path: string, config = server.config) {
-			return isFileLoadingAllowed(config, path);
+		function allowed(path: string, { environments } = server) {
+			return isFileLoadingAllowed(environments.client.config, path);
 		}
 
 		it("should allow files of linked packages", async () => {
@@ -263,15 +263,15 @@ describe("symlinks()", () => {
 			});
 
 			it("should keep the configured entries allowed", async () => {
-				expect(allowed(join(extra, "index.ts"), configured.config)).toBe(true);
+				expect(allowed(join(extra, "index.ts"), configured)).toBe(true);
 			});
 
 			it("should allow files of linked packages", async () => {
-				expect(allowed(join(checkout, "src/index.ts"), configured.config)).toBe(true);
+				expect(allowed(join(checkout, "src/index.ts"), configured)).toBe(true);
 			});
 
 			it("should leave the workspace root to the configured list", async () => {
-				expect(allowed(join(project, "index.ts"), configured.config)).toBe(false);
+				expect(allowed(join(project, "index.ts"), configured)).toBe(false);
 			});
 
 		});
