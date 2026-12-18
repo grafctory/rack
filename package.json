@@ -54,11 +54,11 @@
     "resolve.exports": "^2.0.4"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
-    "typedoc": "^0.28.14",
+    "@types/node": "^22.20.8",
+    "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
     "vite": "^8.4.4",
-    "vitest": "^4.0.13"
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "vite": "^8.0.0"
