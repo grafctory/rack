@@ -3,6 +3,11 @@ title: Project Guidelines
 description: Development guidelines and conventions for the @grafctory/rack package.
 ---
 
+# References
+
+- [resolve.exports](https://github.com/lukeed/resolve.exports) - resolves package `exports` maps under the conditions
+  the linking hooks apply
+
 # Foundational Package
 
 > [!CAUTION]
